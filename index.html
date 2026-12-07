@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Gibson Centro Automotivo - Há 26 anos em Porto Alegre. Peças e acessórios novos para veículos automotores. Atendimento especializado no bairro Sarandi. Ligue (51) 3646-0191." />
+  <meta name="keywords" content="autopeças Porto Alegre, peças automotivas Sarandi, Gibson Centro Automotivo, acessórios veículos POA, autopeças RS" />
+  <meta name="author" content="Gibson Centro Automotivo" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Gibson Centro Automotivo | Peças Automotivas em Porto Alegre" />
+  <meta property="og:description" content="26 anos de tradição em autopeças. Atendimento especializado e peças de qualidade no Sarandi, Porto Alegre - RS." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <title>Gibson Centro Automotivo | Peças Automotivas em Porto Alegre - RS</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%94%A7%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="Gibson Centro Automotivo - Início">
+        <span class="logo__icon" aria-hidden="true">
+          <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="7" cy="17" r="2"></circle>
+            <circle cx="17" cy="17" r="2"></circle>
+            <path d="M5 17H3v-4l2-5h9l3 5h2v4h-2"></path>
+            <path d="M5 12h14"></path>
+          </svg>
+        </span>
+        <span class="logo__text">
+          <strong>Gibson</strong>
+          <small>Centro Automotivo</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegação principal">
+        <ul class="nav__list">
+          <li><a href="#inicio" class="nav__link">Início</a></li>
+          <li><a href="#categorias" class="nav__link">Produtos</a></li>
+          <li><a href="#diferenciais" class="nav__link">Diferenciais</a></li>
+          <li><a href="#sobre" class="nav__link">Sobre</a></li>
+          <li><a href="#contato" class="nav__link">Contato</a></li>
+          <li><a href="#privacidade" class="nav__link nav__link--privacy" data-open-privacy>Privacidade</a></li>
+        </ul>
+      </nav>
+
+      <a href="tel:+555136460191" class="btn btn--primary btn--sm header__cta">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path>
+        </svg>
+        (51) 3646-0191
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="inicio">
+      <div class="hero__overlay"></div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="badge">Há 26 anos no mercado automotivo</span>
+          <h1 class="hero__title">Peças automotivas de <span class="text-accent">confiança</span> em Porto Alegre</h1>
+          <p class="hero__subtitle">
+            A Gibson Centro Automotivo é referência em peças e acessórios novos para veículos automotores no bairro Sarandi. Atendimento especializado, qualidade certificada e preços justos desde 2000.
+          </p>
+          <div class="hero__actions">
+            <a href="#contato" class="btn btn--primary btn--lg">
+              Solicitar orçamento
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="https://wa.me/555136460191" target="_blank" rel="noopener" class="btn btn--whatsapp btn--lg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.693.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+              WhatsApp
+            </a>
+          </div>
+
+          <ul class="hero__stats">
+            <li><strong>26+</strong><span>anos de mercado</span></li>
+            <li><strong>+5.000</strong><span>clientes atendidos</span></li>
+            <li><strong>100%</strong><span>peças novas</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BARRA DE CONFIANÇA ================= -->
+    <section class="trustbar" aria-label="Informações de confiança">
+      <div class="container trustbar__inner">
+        <div class="trustbar__item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          <span>Empresa certificada CNPJ</span>
+        </div>
+        <div class="trustbar__item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          <span>Atendimento rápido</span>
+        </div>
+        <div class="trustbar__item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>Peças de qualidade garantida</span>
+        </div>
+        <div class="trustbar__item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          <span>Localização física em Porto Alegre</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CATEGORIAS ================= -->
+    <section class="section" id="categorias">
+      <div class="container">
+        <header class="section__header">
+          <span class="badge badge--light">Nossos produtos</span>
+          <h2 class="section__title">Categorias de peças e acessórios</h2>
+          <p class="section__subtitle">Trabalhamos com peças novas para veículos automotores, sempre priorizando a qualidade e a procedência dos produtos.</p>
+        </header>
+
+        <div class="grid grid--cards">
+          <article class="card card--product">
+            <div class="card__icon card__icon--red">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="17" r="2"></circle><circle cx="17" cy="17" r="2"></circle><path d="M5 17H3v-4l2-5h9l3 5h2v4h-2"></path></svg>
+            </div>
+            <h3>Motor e componentes</h3>
+            <p>Peças essenciais para o motor do seu veículo, com garantia de procedência e durabilidade.</p>
+            <a href="#contato" class="card__link">Consultar peças →</a>
+          </article>
+
+          <article class="card card--product">
+            <div class="card__icon card__icon--yellow">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+            </div>
+            <h3>Freios e suspensão</h3>
+            <p>Pastilhas, discos, amortecedores e tudo que você precisa para segurança e estabilidade.</p>
+            <a href="#contato" class="card__link">Consultar peças →</a>
+          </article>
+
+          <article class="card card--product">
+            <div class="card__icon card__icon--blue">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg>
+            </div>
+            <h3>Sistema elétrico</h3>
+            <p>Baterias, alternadores, faróis, lâmpadas e componentes elétricos de alta qualidade.</p>
+            <a href="#contato" class="card__link">Consultar peças →</a>
+          </article>
+
+          <article class="card card--product">
+            <div class="card__icon card__icon--green">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="3"></circle></svg>
+            </div>
+            <h3>Filtros e lubrificantes</h3>
+            <p>Filtros de óleo, ar e combustível, além de lubrificantes recomendados pelos fabricantes.</p>
+            <a href="#contato" class="card__link">Consultar peças →</a>
+          </article>
+
+          <article class="card card--product">
+            <div class="card__icon card__icon--purple">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20M2 12l4-4M2 12l4 4M22 12l-4-4M22 12l-4 4"></path></svg>
+            </div>
+            <h3>Transmissão e embreagem</h3>
+            <p>Kits completos para transmissão, embreagem e câmbio, com garantia e procedência.</p>
+            <a href="#contato" class="card__link">Consultar peças →</a>
+          </article>
+
+          <article class="card card--product">
+            <div class="card__icon card__icon--orange">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+            </div>
+            <h3>Acessórios e periféricos</h3>
+            <p>Ampla variedade de acessórios para personalizar, proteger e melhorar seu veículo.</p>
+            <a href="#contato" class="card__link">Consultar peças →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DIFERENCIAIS ================= -->
+    <section class="section section--dark" id="diferenciais">
+      <div class="container">
+        <header class="section__header section__header--light">
+          <span class="badge badge--light">Por que escolher</span>
+          <h2 class="section__title">Nossos diferenciais</h2>
+          <p class="section__subtitle">Mais de duas décadas construindo confiança com clientes de toda a região metropolitana de Porto Alegre.</p>
+        </header>
+
+        <div class="grid grid--features">
+          <div class="feature">
+            <div class="feature__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
+            </div>
+            <h3>Procedência garantida</h3>
+            <p>Todos os produtos são novos e passam por rigorosa seleção de fornecedores.</p>
+          </div>
+
+          <div class="feature">
+            <div class="feature__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            </div>
+            <h3>Atendimento ágil</h3>
+            <p>Equipe experiente pronta para atender e encontrar a peça certa para o seu veículo.</p>
+          </div>
+
+          <div class="feature">
+            <div class="feature__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+            </div>
+            <h3>Preço justo</h3>
+            <p>Preços competitivos e transparência total em cada orçamento solicitado.</p>
+          </div>
+
+          <div class="feature">
+            <div class="feature__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </div>
+            <h3>Tradição e confiança</h3>
+            <p>26 anos de história, construindo relacionamentos duradouros com nossos clientes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SOBRE ================= -->
+    <section class="section" id="sobre">
+      <div class="container sobre">
+        <div class="sobre__text">
+          <span class="badge badge--light">Sobre nós</span>
+          <h2 class="section__title">Gibson Centro Automotivo: 26 anos de tradição</h2>
+          <p>A <strong>Gibson Comercio de Pecas Automotivas LTDA</strong> foi fundada em <strong>16 de maio de 2000</strong> e, desde então, atua no comércio varejista de peças e acessórios novos para veículos automotores. São mais de duas décadas de dedicação e compromisso com clientes da zona norte de Porto Alegre e região metropolitana.</p>
+          <p>Localizada na <strong>Avenida Sertório, 7053, bairro Sarandi</strong>, a empresa consolidou-se como referência em atendimento de qualidade, oferecendo produtos de procedência garantida e orientação técnica especializada.</p>
+          <p>Trabalhamos com uma ampla linha de peças para veículos nacionais e importados, sempre priorizando a segurança e o bom desempenho do seu automóvel. Nosso compromisso vai além da venda: queremos que cada cliente saia com a peça correta e a certeza de ter feito um bom negócio.</p>
+
+          <ul class="sobre__list">
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Empresa familiar com tradição no bairro Sarandi</li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Atendimento personalizado e especializado</li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Peças novas com garantia e procedência</li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Fácil acesso pela Avenida Sertório</li>
+          </ul>
+        </div>
+
+        <aside class="sobre__card">
+          <h3>Dados da empresa</h3>
+          <dl class="info-list">
+            <div class="info-list__item">
+              <dt>Razão Social</dt>
+              <dd>Gibson Comercio de Pecas Automotivas LTDA</dd>
+            </div>
+            <div class="info-list__item">
+              <dt>Nome Fantasia</dt>
+              <dd>Gibson Centro Automotivo</dd>
+            </div>
+            <div class="info-list__item">
+              <dt>CNPJ</dt>
+              <dd>03.819.515/0001-06</dd>
+            </div>
+            <div class="info-list__item">
+              <dt>Abertura</dt>
+              <dd>16 de maio de 2000</dd>
+            </div>
+            <div class="info-list__item">
+              <dt>Porte</dt>
+              <dd>Micro Empresa</dd>
+            </div>
+            <div class="info-list__item">
+              <dt>Atividade</dt>
+              <dd>Comércio varejista de peças e acessórios novos para veículos automotores</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= LOCALIZAÇÃO E CONTATO ================= -->
+    <section class="section section--light" id="contato">
+      <div class="container">
+        <header class="section__header">
+          <span class="badge badge--light">Fale conosco</span>
+          <h2 class="section__title">Entre em contato</h2>
+          <p class="section__subtitle">Estamos prontos para atender você. Solicite seu orçamento ou tire suas dúvidas.</p>
+        </header>
+
+        <div class="contato">
+          <!-- Coluna: informações -->
+          <div class="contato__info">
+            <div class="info-card">
+              <div class="info-card__icon info-card__icon--red">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <div>
+                <h4>Endereço</h4>
+                <p>Avenida Sertório, 7053<br />Sarandi — Porto Alegre / RS<br />CEP: 91130-721</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-card__icon info-card__icon--yellow">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </div>
+              <div>
+                <h4>Telefone</h4>
+                <p><a href="tel:+555136460191">(51) 3646-0191</a></p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-card__icon info-card__icon--blue">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              </div>
+              <div>
+                <h4>Horário de atendimento</h4>
+                <p>Segunda a sexta: 8h às 18h<br />Sábado: 8h às 12h</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-card__icon info-card__icon--green">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div>
+                <h4>Atendimento online</h4>
+                <p>Envie sua mensagem pelo formulário ao lado ou pelo WhatsApp.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Coluna: formulário -->
+          <form class="contato__form" id="contactForm" novalidate>
+            <h3>Solicite um orçamento</h3>
+            <p class="form__hint">Preencha os dados abaixo e entraremos em contato.</p>
+
+            <div class="form__group">
+              <label for="nome">Nome completo *</label>
+              <input type="text" id="nome" name="nome" required placeholder="Seu nome" autocomplete="name" />
+            </div>
+
+            <div class="form__group">
+              <label for="telefone">Telefone / WhatsApp *</label>
+              <input type="tel" id="telefone" name="telefone" required placeholder="(51) 9 9999-9999" autocomplete="tel" />
+            </div>
+
+            <div class="form__group">
+              <label for="veiculo">Veículo (marca/modelo/ano)</label>
+              <input type="text" id="veiculo" name="veiculo" placeholder="Ex: Volkswagen Gol 2018" />
+            </div>
+
+            <div class="form__group">
+              <label for="mensagem">Mensagem *</label>
+              <textarea id="mensagem" name="mensagem" rows="4" required placeholder="Descreva a peça ou serviço que precisa"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--lg btn--full">
+              Enviar mensagem
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+
+            <p class="form__privacy">
+              Ao enviar, você concorda com nossa
+              <a href="#privacidade" data-open-privacy>Política de Privacidade</a>.
+            </p>
+
+            <div class="form__feedback" id="formFeedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <div class="logo logo--footer">
+          <span class="logo__icon" aria-hidden="true">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="17" r="2"></circle><circle cx="17" cy="17" r="2"></circle><path d="M5 17H3v-4l2-5h9l3 5h2v4h-2"></path><path d="M5 12h14"></path></svg>
+          </span>
+          <span class="logo__text">
+            <strong>Gibson</strong>
+            <small>Centro Automotivo</small>
+          </span>
+        </div>
+        <p>Há 26 anos oferecendo peças automotivas de qualidade em Porto Alegre. Tradição, confiança e compromisso com o seu veículo.</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Navegação</h4>
+        <ul class="footer__links">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#categorias">Produtos</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#contato">Contato</a></li>
+          <li><a href="#privacidade" data-open-privacy>Política de Privacidade</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contato</h4>
+        <ul class="footer__contact">
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            Av. Sertório, 7053 — Sarandi<br />Porto Alegre / RS — CEP 91130-721
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <a href="tel:+555136460191">(51) 3646-0191</a>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="M6 8h.01M6 12h.01M6 16h.01M10 8h8M10 12h8M10 16h8"></path></svg>
+            CNPJ: 03.819.515/0001-06
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; <span id="anoAtual"></span> Gibson Centro Automotivo — Todos os direitos reservados.</p>
+        <p>
+          <a href="#privacidade" data-open-privacy>Política de Privacidade</a>
+          <span aria-hidden="true">·</span>
+          <a href="#privacidade" data-open-privacy>Termos de Uso</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= MODAL: POLÍTICA DE PRIVACIDADE ================= -->
+  <div class="modal" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle" aria-hidden="true">
+    <div class="modal__overlay" data-close-privacy></div>
+    <div class="modal__content">
+      <header class="modal__header">
+        <h2 id="privacyTitle">Política de Privacidade</h2>
+        <button class="modal__close" aria-label="Fechar política de privacidade" data-close-privacy>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </header>
+
+      <div class="modal__body">
+        <p class="privacy__updated"><strong>Última atualização:</strong> janeiro de 2026</p>
+
+        <p>A <strong>Gibson Comercio de Pecas Automotivas LTDA</strong>, inscrita no CNPJ sob o nº <strong>03.819.515/0001-06</strong>, com nome fantasia <strong>Gibson Centro Automotivo</strong>, com sede na <strong>Avenida Sertório, 7053, bairro Sarandi, Porto Alegre/RS, CEP 91130-721</strong>, valoriza a privacidade e a segurança dos dados pessoais de seus clientes, visitantes e usuários do site. Esta Política de Privacidade descreve como coletamos, usamos, armazenamos, compartilhamos e protegemos as informações pessoais, em conformidade com a <strong>Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 — LGPD)</strong>, o <strong>Marco Civil da Internet (Lei nº 12.965/2014)</strong> e demais legislações aplicáveis.</p>
+
+        <h3>1. Informações que coletamos</h3>
+        <p>Podemos coletar as seguintes categorias de dados pessoais:</p>
+        <ul>
+          <li><strong>Dados fornecidos por você:</strong> nome completo, telefone, e-mail, endereço, informações sobre o veículo (marca, modelo, ano, placa) e conteúdo das mensagens enviadas por meio do formulário de contato ou WhatsApp.</li>
+          <li><strong>Dados de navegação:</strong> endereço IP, tipo de navegador, dispositivo utilizado, páginas visitadas, tempo de permanência, data e hora de acesso, e origem do acesso (por exemplo, mecanismos de busca ou anúncios).</li>
+          <li><strong>Cookies e tecnologias similares:</strong> utilizamos cookies para melhorar sua experiência, personalizar conteúdo e medir a eficácia de nossas campanhas publicitárias.</li>
+        </ul>
+
+        <h3>2. Finalidade do tratamento dos dados</h3>
+        <p>Os dados pessoais coletados são utilizados para as seguintes finalidades:</p>
+        <ul>
+          <li>Atender solicitações de orçamento, dúvidas e pedidos de informação;</li>
+          <li>Realizar contato telefônico, por e-mail ou WhatsApp sobre produtos e serviços solicitados;</li>
+          <li>Melhorar a experiência de navegação e a usabilidade do site;</li>
+          <li>Enviar comunicações promocionais, mediante consentimento prévio, quando aplicável;</li>
+          <li>Cumprir obrigações legais, regulatórias e fiscais;</li>
+          <li>Prevenir fraudes e garantir a segurança da informação;</li>
+          <li>Realizar campanhas publicitárias segmentadas em plataformas como Google Ads e Meta Ads, respeitando as configurações de privacidade de cada usuário.</li>
+        </ul>
+
+        <h3>3. Base legal para o tratamento</h3>
+        <p>O tratamento de dados pessoais pela Gibson Centro Automotivo fundamenta-se nas seguintes bases legais previstas no art. 7º da LGPD:</p>
+        <ul>
+          <li><strong>Consentimento</strong> do titular, para envio de comunicações promocionais;</li>
+          <li><strong>Execução de contrato</strong> ou procedimentos preliminares, quando houver relação comercial;</li>
+          <li><strong>Cumprimento de obrigação legal ou regulatória</strong> pela empresa;</li>
+          <li><strong>Legítimo interesse</strong> do controlador, para melhoria dos serviços, segurança e prevenção de fraudes.</li>
+        </ul>
+
+        <h3>4. Compartilhamento de dados</h3>
+        <p>A Gibson Centro Automotivo <strong>não vende, aluga ou comercializa</strong> dados pessoais de seus clientes. O compartilhamento ocorre apenas com:</p>
+        <ul>
+          <li>Prestadores de serviços de hospedagem, tecnologia e marketing digital, sempre mediante contratos de confidencialidade;</li>
+          <li>Plataformas de anúncios (Google Ads, Meta Ads) para fins de mensuração de campanhas, conforme as políticas de privacidade de cada plataforma;</li>
+          <li>Autoridades públicas, quando exigido por lei, ordem judicial ou requisição administrativa.</li>
+        </ul>
+
+        <h3>5. Armazenamento e segurança</h3>
+        <p>Os dados pessoais são armazenados em servidores seguros, com adoção de medidas técnicas e administrativas adequadas para protegê-los contra acessos não autorizados, perda, destruição, alteração ou qualquer forma de tratamento inadequado. Entre as medidas adotadas estão:</p>
+        <ul>
+          <li>Uso de conexões criptografadas (HTTPS);</li>
+          <li>Controle de acesso restrito a colaboradores autorizados;</li>
+          <li>Backups periódicos e monitoramento de ambientes;</li>
+          <li>Políticas internas de segurança da informação.</li>
+        </ul>
+
+        <h3>6. Tempo de retenção</h3>
+        <p>Os dados pessoais serão mantidos pelo tempo necessário ao cumprimento das finalidades para as quais foram coletados, observados os prazos legais aplicáveis, especialmente obrigações fiscais e consumeristas, ou até que o titular solicite sua exclusão, ressalvadas as hipóteses legais de retenção obrigatória.</p>
+
+        <h3>7. Direitos do titular</h3>
+        <p>Nos termos do art. 18 da LGPD, o titular dos dados tem o direito de:</p>
+        <ul>
+          <li>Confirmar a existência de tratamento de seus dados;</li>
+          <li>Acessar os dados pessoais tratados pela empresa;</li>
+          <li>Corrigir dados incompletos, inexatos ou desatualizados;</li>
+          <li>Solicitar a anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com a LGPD;</li>
+          <li>Solicitar a portabilidade dos dados a outro fornecedor de serviço ou produto;</li>
+          <li>Eliminar dados pessoais tratados com base no consentimento;</li>
+          <li>Obter informações sobre compartilhamento de dados;</li>
+          <li>Revogar o consentimento a qualquer momento;</li>
+          <li>Apresentar reclamação à Autoridade Nacional de Proteção de Dados (ANPD).</li>
+        </ul>
+        <p>Para exercer qualquer um desses direitos, o titular pode entrar em contato pelo telefone <strong>(51) 3646-0191</strong> ou comparecer pessoalmente ao endereço da empresa.</p>
+
+        <h3>8. Cookies e tecnologias de rastreamento</h3>
+        <p>Utilizamos cookies próprios e de terceiros para:</p>
+        <ul>
+          <li>Manter a funcionalidade do site;</li>
+          <li>Analisar o tráfego e o comportamento de navegação (Google Analytics);</li>
+          <li>Mensurar conversões de campanhas publicitárias (Google Ads, Meta Pixel);</li>
+          <li>Personalizar conteúdo e anúncios exibidos ao usuário.</li>
+        </ul>
+        <p>O usuário pode, a qualquer momento, gerenciar ou desativar cookies diretamente nas configurações de seu navegador. A desativação de cookies pode impactar a experiência de navegação, mas não impede o acesso ao conteúdo do site.</p>
+
+        <h3>9. Links para sites de terceiros</h3>
+        <p>Este site pode conter links para sites de terceiros, como redes sociais e plataformas de mensagens. A Gibson Centro Automotivo não se responsabiliza pelas práticas de privacidade desses sites, recomendando a leitura das respectivas políticas de privacidade.</p>
+
+        <h3>10. Transferência internacional de dados</h3>
+        <p>Alguns dos serviços utilizados, como plataformas de hospedagem e ferramentas de análise, podem processar dados em servidores localizados fora do Brasil. Nesses casos, são observadas as garantias previstas na LGPD para transferência internacional de dados, incluindo cláusulas contratuais e níveis adequados de proteção.</p>
+
+        <h3>11. Alterações desta Política</h3>
+        <p>A Gibson Centro Automotivo reserva-se o direito de atualizar esta Política de Privacidade a qualquer momento, visando refletir mudanças legislativas, tecnológicas ou operacionais. Recomendamos a consulta periódica desta página. A data de "última atualização" no topo indica quando ocorreu a revisão mais recente.</p>
+
+        <h3>12. Encarregado de Proteção de Dados (DPO)</h3>
+        <p>Para exercer seus direitos ou esclarecer dúvidas sobre o tratamento de dados pessoais, entre em contato:</p>
+        <ul>
+          <li><strong>Empresa:</strong> Gibson Centro Automotivo</li>
+          <li><strong>Endereço:</strong> Avenida Sertório, 7053 — Sarandi — Porto Alegre/RS — CEP 91130-721</li>
+          <li><strong>Telefone:</strong> (51) 3646-0191</li>
+          <li><strong>CNPJ:</strong> 03.819.515/0001-06</li>
+        </ul>
+
+        <h3>13. Legislação aplicável</h3>
+        <p>Esta Política de Privacidade é regida pelas leis brasileiras, em especial pela Lei nº 13.709/2018 (LGPD), pelo Marco Civil da Internet (Lei nº 12.965/2014), pelo Código de Defesa do Consumidor (Lei nº 8.078/1990) e demais normas aplicáveis. Eventuais controvérsias serão resolvidas no foro da comarca de Porto Alegre/RS.</p>
+
+        <p class="privacy__final"><em>Ao utilizar nossos serviços e navegar em nosso site, você declara estar ciente e de acordo com os termos desta Política de Privacidade.</em></p>
+      </div>
+
+      <footer class="modal__footer">
+        <button class="btn btn--primary" data-close-privacy>Entendi e concordo</button>
+      </footer>
+    </div>
+  </div>
+
+  <!-- ================= WHATSAPP FIXO ================= -->
+  <a href="https://wa.me/555136460191" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Falar no WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.693.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
